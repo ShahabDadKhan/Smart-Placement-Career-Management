@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f4f0e6;
+  color: #1c241f;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+input:not([type='checkbox']):not([type='file']),
+select,
+textarea {
+  @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none ring-pine focus:ring-2;
+}
+
+textarea {
+  min-height: 96px;
+}
